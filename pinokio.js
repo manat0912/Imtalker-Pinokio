@@ -3,7 +3,7 @@ module.exports = {
   version: "3.7",
   title: "IMTalker",
   description: "",
-  icon: "icon.html; charset=UTF-8",
+  icon: "icon.png",
   menu: async (kernel, info) => {
     let installed = info.exists("app/env")
     let running = {
